@@ -20,10 +20,10 @@ Since 2014 I've been keeping a chronicle of albums. This is typically music that
 7) [Caffeine - MattstaGraham](https://youtu.be/xW5hRE5XDGM?si=eLkgy_niaJpDwJQt)
 8) [The Hard Way - Cameron Whitcomb](https://youtu.be/z5ZX7r5dop8?si=CCFuPLacn_EDe2ht)
 9) [Sick Boi - Ren](https://youtu.be/3Q6uCrpzbPY?si=qh3BMfZtfyEthZ7P)
-10) [No Place Like Home](https://youtu.be/s1ocw8WvZUo?si=35kG5i1hwZwM9tQQ)
+10) [No Place Like Home - Badflower](https://youtu.be/s1ocw8WvZUo?si=35kG5i1hwZwM9tQQ)
 11) [White Bikes - Thursday](https://youtu.be/hhTwE_DiKJM?si=iUeD7W3Q3O0JuFv_) 
 12) [Westfall - Okkervil River](https://youtu.be/EvQCYghdcys?si=dzSjzBisn8lBeU7I) 
-13) [Dail Drunk - Noah Kahan & Post Malone](https://youtu.be/tGVRsIDNuKU?si=rylJPJIQzr7P-L04) 
+13) [Dial Drunk - Noah Kahan & Post Malone](https://youtu.be/tGVRsIDNuKU?si=rylJPJIQzr7P-L04) 
 14) [The Lightning Strike (What If This Storm Ends?) - Snow Patrol](https://youtu.be/S0BDS0-ZwOw?si=eQNSsDxN8pD9b0zx)
 15) [This Is What I Live For - Blue October](https://youtu.be/1gMHJqQGMd0?si=HkQB4CR0p3-EHVHI)
 
