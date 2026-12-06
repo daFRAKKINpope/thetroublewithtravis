@@ -1,5 +1,5 @@
 +++
-date = '2026-06-17T20:00:00-06:00'
+date = '2026-12-06T13:01:43-06:00'
 draft = false
 title = 'Annual Albums'
 toc = true
@@ -10,20 +10,23 @@ tocopen = true
 Since 2014 I've been keeping a chronicle of albums. This is typically music that I find during that year, or that was relevant to me in some way personally. This page serves as a archive of those albums so the songs are not lost. As a rule, album titles and songs are locked after the year's end.
 
 ## Annual Albums
-### Until Failure (in progress, subject to change) (2026)
-1) Wanderer - Happy Landing
-2) Breathe (2am) - Anna Nalick
-3) (Can't You) Trip Like I Do - Filter & The Crystal Method
-4) Stars - Sixx:AM
-5) NERVOUS SYSTEM - Bad Omens & iRis.EXE
-6) The Welterweight - All Them Witches
-7) Sick Boi - Ren
-8) God Needs The Devil - Jonah Kagen
-9) Sweet Tooth - Scott Helman
-10) Don't Haunt This Place - The Rural Alberta Advantage
-11) Under The Milky Way - The Church 
-12) Pure Morning - Placebo 
-13) Blackbird Song - Lee DeWyze 
+### Until Failure (2026)
+1) [Matches (Alternate Version) - Jonah Kagen](https://youtu.be/pMuHkYSWI_k?si=Eg38jkygjk2L1eqX)
+2) [Drywall - Public Works](https://youtu.be/Tf-QHhpb0vs?si=QOmkVCuBrFohAk7F)
+3) [King for a Day (ft. Kellin Quinn) - Pierce The Veil](https://youtu.be/icXUkIfZxyg?si=1KHcRMUhYYf8Tnpz)
+4) [HURT - Dead Poet Society](https://youtu.be/j-hrEMw4V4Q?si=utdn5fUNEa0NoyVL)
+5) [Wolf Like Me - The Listros](https://youtu.be/MG9W3S_1QPc?si=iXV0vjuKYqQ8PLrq)
+6) [Thanks But No Thanks - Fenwick & the Futures](https://youtu.be/L-LffI31YHE?si=G8LS6qLeQmabHpNr)
+7) [Caffeine - MattstaGraham](https://youtu.be/xW5hRE5XDGM?si=eLkgy_niaJpDwJQt)
+8) [The Hard Way - Cameron Whitcomb](https://youtu.be/z5ZX7r5dop8?si=CCFuPLacn_EDe2ht)
+9) [Sick Boi - Ren](https://youtu.be/3Q6uCrpzbPY?si=qh3BMfZtfyEthZ7P)
+10) [No Place Like Home](https://youtu.be/s1ocw8WvZUo?si=35kG5i1hwZwM9tQQ)
+11) [White Bikes - Thursday](https://youtu.be/hhTwE_DiKJM?si=iUeD7W3Q3O0JuFv_) 
+12) [Westfall - Okkervil River](https://youtu.be/EvQCYghdcys?si=dzSjzBisn8lBeU7I) 
+13) [Dail Drunk - Noah Kahan & Post Malone](https://youtu.be/tGVRsIDNuKU?si=rylJPJIQzr7P-L04) 
+14) [The Lightning Strike (What If This Storm Ends?) - Snow Patrol](https://youtu.be/S0BDS0-ZwOw?si=eQNSsDxN8pD9b0zx)
+15) [This Is What I Live For - Blue October](https://youtu.be/1gMHJqQGMd0?si=HkQB4CR0p3-EHVHI)
+
 
 ### Pathfinder (2025)
 1) [Fruit Bat - Of Monsters and Men](https://www.youtube.com/results?search_query=Fruit+Bat+-+Of+Monsters+and+Men)
